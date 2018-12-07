@@ -4,12 +4,12 @@
     * Removes ingredient from recipe _(if have difficulty removes from both)_
 
   * ### Add  
-    * #### ezlib.recipe.ingredient.add(recipe_name, ingredient, amount, type)
+    * #### ezlib.recipe.ingredient.add(recipe_name, ingredient, amount, _type_)
     * Adds ingredient to recipe _(if have difficulty adds to both)_
       * **Type** is optional "item" can be changed to "fluid" by 1 or "fluid"
 
   * ### Replace
-    * #### ezlib.recipe.ingredient.replace(recipe_name, ingredient_old, ingredient_new, amount, type)
+    * #### ezlib.recipe.ingredient.replace(recipe_name, ingredient_old, ingredient_new, amount, _type_)
     * Replacing ingredient ingredient_old to ingredient_new _(if have difficulty adds to both)_
       * **Type** is optional "item" can be changed to "fluid" by 1 or "fluid"
 
