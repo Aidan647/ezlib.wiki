@@ -1,6 +1,6 @@
 * # Ingredient
   * ###  Remove
-    * #### ezlib.recipe.ingridient.remove({recipe_name="recipe_name", ingredient="ingredient"})
+    * #### ezlib.recipe.ingridient.remove(recipe_name, ingredient)
     * Removes ingredient from recipe (_if have difficulty removes from both_)
 
   * ### Add  
