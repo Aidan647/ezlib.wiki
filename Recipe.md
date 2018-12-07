@@ -14,7 +14,7 @@
       * **Type** is optional "item" can be changed to "fluid" by 1 or "fluid"
 
   * ### Get 
-    * #### ezlib.recipe.ingredient.get(recipe_name) or ezlib.recipe.ingredient.get({recipe_name = "name",type= "type", difficulty = "difficulty", ingredient= "ingredient")
+    * #### ezlib.recipe.ingredient.get(_recipe_name_) or ezlib.recipe.ingredient.get({_recipe_name = "name"_,type= "type", difficulty = "difficulty", ingredient= "ingredient")
     * Returns ingredient list or **true/false**
       * **Type** is optional filter can be 1, 2, "item" or "fluid"
       * **Difficulty** is optional can be 0, 1, "normal" or "expensive" _(default is normal)_
