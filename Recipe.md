@@ -1,14 +1,22 @@
 * # Ingredient
   * ###  Remove
     * #### ezlib.recipe.ingridient.remove(recipe_name, ingredient)
-    * Removes ingredient from recipe (_if have difficulty removes from both_)
+    * Removes ingredient from recipe _(if have difficulty removes from both)_
 
   * ### Add  
     * #### ezlib.recipe.ingredient.add(recipe_name, ingredient, amount, type)
-    * Adds ingredient to recipe (_if have difficulty adds to both_)
+    * Adds ingredient to recipe _(if have difficulty adds to both)_
       * **Type** is optional "item" can be changed to "fluid" by 1 or "fluid"
 
   * ### Replace
     * #### ezlib.recipe.ingredient.replace(recipe_name, ingredient_old, ingredient_new, amount, type)
-    * Replacing ingredient ingredient_old to ingredient_new(_if have difficulty adds to both_)
+    * Replacing ingredient ingredient_old to ingredient_new _(if have difficulty adds to both)_
       * **Type** is optional "item" can be changed to "fluid" by 1 or "fluid"
+
+  * ### Get 
+    * #### ezlib.recipe.ingredient.get(recipe_name)
+    * #### ezlib.recipe.ingredient.get({recipe_name = "name",type= "type", difficulty = "difficulty", ingredient= "ingredient")
+    * Returns ingredient list or **true/false**
+      * **Type** is optional filter can be 1, 2, "item" or "fluid"
+      * **Difficulty** is optional can be 0, 1, "normal" or "expensive" _(default is normal)_
+      * **Ingredient** is optional can be any item/fluid name _(if used returns_ **true/false**_)_
