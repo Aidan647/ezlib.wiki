@@ -52,7 +52,8 @@
     * #### ezlib.recipe.find.ingredient(ingredient)
     * Returns recipe name(s) as table or string which contains ingredient
 
-  * ### Result
-    * #### ezlib.recipe.find.result(ingredient)
-    * Returns recipe name(s) as table or string which contains result
+* # Get
+  * List
+    * **ezlib.recipe.get.list()**
+    * Returns all recipe list or string
 
