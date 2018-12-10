@@ -32,6 +32,6 @@
       * Returns tech name(s) as table or string which contains recipe
 
   * ###  Unlock modifer
-    * #### ezlib.tech.find.unlock_modifer(type_, modifier_)
+    * #### ezlib.tech.find.unlock_modifer(type, _modifier_)
       * Returns tech name(s) as table or string which contains effect type
       * **modifier** is optional filter and can be any number
