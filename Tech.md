@@ -35,3 +35,8 @@
     * #### ezlib.tech.find.unlock_modifer(type, _modifier_)
       * Returns tech name(s) as table or string which contains effect type
       * **modifier** is optional filter and can be any number
+
+* # Get
+  * ### List
+    * **ezlib.tech.get.list()**
+    * Returns all technology list or string
