@@ -53,7 +53,7 @@
     * Returns recipe name(s) as table or string which contains ingredient
 
 * # Get
-  * List
+  * ### List
     * **ezlib.recipe.get.list()**
     * Returns all recipe list or string
 
