@@ -45,3 +45,12 @@
       * **Difficulty** is optional can be 0, 1, "normal" or "expensive" _(default is normal)_
       * **Ingredient** is optional can be any item/fluid name _(if used returns_ **true/false**_)_
 
+* # Find
+  * ###  Ingredient
+    * #### ezlib.recipe.find.ingredient(ingredient)
+    * Returns recipe name(s) as table or string which contains ingredient
+
+  * ### Result
+    * #### ezlib.recipe.find.result(ingredient)
+    * Returns recipe name(s) as table or string which contains result
+
