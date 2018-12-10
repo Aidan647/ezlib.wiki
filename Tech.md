@@ -4,7 +4,7 @@
       * Add recipe as unlock-recipe effect to tech
 
   * ###  Unlock modifer
-    * #### ezlib.tech.add.unlock_recipe(tech_name, effect, modifier_, ammo_category_)
+    * #### ezlib.tech.add.unlock_recipe(tech_name, effect, modifier, _ammo_category_)
       * Add effect to tech
       * **ammo_category** needed only if **effect** is ammo-damage or gun-speed
 
@@ -18,7 +18,7 @@
       * Removes unlock-recipe effect from tech _(if have)_
 
   * ###  Unlock modifer
-    * #### ezlib.tech.remove.unlock_recipe(tech_name, effect_, ammo_category_)
+    * #### ezlib.tech.remove.unlock_recipe(tech_name, effect, _ammo_category_)
       * Removes effect from tech _(if have)_
       * **ammo_category** is optional only if **effect** is ammo-damage or gun-speed
 
