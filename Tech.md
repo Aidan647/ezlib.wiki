@@ -38,5 +38,6 @@
 
 * # Get
   * ### List
-    * **ezlib.tech.get.list()**
+    * **ezlib.tech.get.list(_value_)**
     * Returns all technology list or string
+    * **Value** can be table only in tech format uses as filter
