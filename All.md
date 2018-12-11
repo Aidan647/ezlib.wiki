@@ -31,4 +31,4 @@
 # [Other](https://github.com/Aidan647/ezlib/wiki/Other)
 [ezlib.log_tbl(table)](https://github.com/Aidan647/ezlib/wiki/Other#table-to-log)  
 [ezlib.tbl.remove(list1, list2)](https://github.com/Aidan647/ezlib/wiki/Other#remove)  
-[ezlib.tbl.add(list1, list2, list3, list4, list5)](https://github.com/Aidan647/ezlib/wiki/Other#add)  
+[ezlib.tbl.add(value_1, value_2, value_3, value_4, value_5)](https://github.com/Aidan647/ezlib/wiki/Other#add)  
