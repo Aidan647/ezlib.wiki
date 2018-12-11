@@ -7,7 +7,7 @@
     * Removes **list2** from **list1**
     * **list2** can be string
   * ### add
-    * #### ezlib.tbl.add(list1, list2)
-    * Add **list2** to **list1**
-    * **list2** can be string
+    * #### ezlib.tbl.add(_value_1, value_2, value_3, value_4, value_5_)
+    * Returns **values** sum
+    * **values** can be string or table
     
