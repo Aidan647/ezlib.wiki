@@ -1,7 +1,7 @@
 ezlib.item.get.list(_value_)  
 ezlib.recipe.get.list(_value_)  
 ezlib.tech.get.list(_value_)  
-> ezlib.entity.get.list(type,_value_) **soon**
+ezlib.entity.get.list(type,_value_)  
 
 **Value**
 value is table in format any of item,recipe,tech,_entity_  
