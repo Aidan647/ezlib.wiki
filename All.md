@@ -9,7 +9,7 @@
 [ezlib.recipe.result.get(recipe_name)](https://github.com/Aidan647/ezlib/wiki/Recipe#replace-1)  
 [ezlib.recipe.find.ingredient(ingredient)](https://github.com/Aidan647/ezlib/wiki/Recipe#ingredient-1)  
 [ezlib.recipe.find.result(ingredient)](https://github.com/Aidan647/ezlib/wiki/Recipe#result-1)  
-[ezlib.tech.get.list(_value_)](https://github.com/Aidan647/ezlib/wiki/Recipe#list)  
+[ezlib.recipe.get.list(_value_)](https://github.com/Aidan647/ezlib/wiki/Recipe#list)  
 
 ***
 # [Item](https://github.com/Aidan647/ezlib/wiki/Item#list)  
@@ -24,7 +24,7 @@
 [ezlib.tech.remove.prerequisites(tech_name, tech_name_2)](https://github.com/Aidan647/ezlib/wiki/Tech#prerequisites-1)  
 [ezlib.tech.find.unlock_recipe(recipe)](https://github.com/Aidan647/ezlib/wiki/Tech#unlock-recipe-2)  
 [ezlib.tech.find.unlock_modifer(type, _modifier_)](https://github.com/Aidan647/ezlib/wiki/Tech#unlock-modifer-2)  
-[ezlib.recipe.get.list(_value_)](https://github.com/Aidan647/ezlib/wiki/Tech#list)  
+[ezlib.tech.get.list(_value_)](https://github.com/Aidan647/ezlib/wiki/Tech#list)  
 
 ***
 
