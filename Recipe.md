@@ -55,6 +55,7 @@
 * # Get
   * ### List
     * **ezlib.recipe.get.list(_value_)**
+    * [More is here](https://github.com/Aidan647/ezlib/wiki/get.list)
     * Returns all recipe list or string
     * **Value** can be table only in recipe format uses as filter
 
