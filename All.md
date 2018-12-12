@@ -12,8 +12,13 @@
 [ezlib.recipe.get.list(_value_)](https://github.com/Aidan647/ezlib/wiki/Recipe#list)  
 
 ***
-# [Item](https://github.com/Aidan647/ezlib/wiki/Item#list)  
+# [Item](https://github.com/Aidan647/ezlib/wiki/Item)  
 [ezlib.item.get.list(_value_)](https://github.com/Aidan647/ezlib/wiki/Item#list)  
+
+***
+# [Entity](https://github.com/Aidan647/ezlib/wiki/Entity)  
+[ezlib.Entity.get.list(type,_value_)](https://github.com/Aidan647/ezlib/wiki/Entity#list)  
+
 ***
 # [Tech](https://github.com/Aidan647/ezlib/wiki/Tech)
 [ezlib.tech.add.unlock_recipe(tech_name, recipe)](https://github.com/Aidan647/ezlib/wiki/Tech#unlock-recipe)  
