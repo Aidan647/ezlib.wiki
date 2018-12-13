@@ -9,6 +9,9 @@
   * ### add
     * #### ezlib.tbl.add(_value_1, value_2, value_3, value_4, value_5_)
     * Returns **values** sum
-    * **values** can be string or table
-ezlib.add.string1(string1, string2, string3, string4, string5)
+    * **values** can be string or table  
+   
+    * #### ezlib.string.add(_string_1_, _string_2_, _string_3_, _string_4_, _string_5_)
+    * Returns **values** sum
+    * **values** are string
     
