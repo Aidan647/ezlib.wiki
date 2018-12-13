@@ -1,15 +1,15 @@
 # [Recipe](https://github.com/Aidan647/ezlib/wiki/Recipe)
-[ezlib.recipe.ingridient.remove(recipe_name, ingredient)](https://github.com/Aidan647/ezlib/wiki/Recipe#remove)  
-[ezlib.recipe.ingredient.add(recipe_name, ingredient, amount, _type_)](https://github.com/Aidan647/ezlib/wiki/Recipe#add)  
-[ezlib.recipe.ingredient.replace(recipe_name, ingredient_old, ingredient_new, amount, _type_)](https://github.com/Aidan647/ezlib/wiki/Recipe#replace)  
-[ezlib.recipe.ingredient.get(recipe_name)](https://github.com/Aidan647/ezlib/wiki/Recipe#get)  
-[ezlib.recipe.result.remove(recipe_name, ingredient)](https://github.com/Aidan647/ezlib/wiki/Recipe#remove-1)  
-[ezlib.recipe.result.add(recipe_name, ingredient, amount, _type_)](https://github.com/Aidan647/ezlib/wiki/Recipe#add-1)  
-[ezlib.recipe.result.replace(recipe_name, ingredient_old, ingredient_new, amount, _type_)](https://github.com/Aidan647/ezlib/wiki/Recipe#replace-1)  
-[ezlib.recipe.result.get(recipe_name)](https://github.com/Aidan647/ezlib/wiki/Recipe#replace-1)  
+[ezlib.recipe.add.ingredient(recipe_name, ingredient, amount, _type_)](https://github.com/Aidan647/ezlib/wiki/Recipe#add)  
+[ezlib.recipe.add.result(recipe_name, ingredient, amount, _type_)](https://github.com/Aidan647/ezlib/wiki/Recipe#add-1)  
+[ezlib.recipe.remove.ingridient(recipe_name, ingredient)](https://github.com/Aidan647/ezlib/wiki/Recipe#remove)   
+[ezlib.recipe.remove.result(recipe_name, ingredient)](https://github.com/Aidan647/ezlib/wiki/Recipe#remove-1)  
+[ezlib.recipe.replace.ingredient(recipe_name, ingredient_old, ingredient_new, amount, _type_)](https://github.com/Aidan647/ezlib/wiki/Recipe#replace)  
+[ezlib.recipe.replace.result(recipe_name, ingredient_old, ingredient_new, amount, _type_)](https://github.com/Aidan647/ezlib/wiki/Recipe#replace-1)  
+[ezlib.recipe.get.ingredient(recipe_name)](https://github.com/Aidan647/ezlib/wiki/Recipe#get)  
+[ezlib.recipe.get.result(recipe_name)](https://github.com/Aidan647/ezlib/wiki/Recipe#replace-1)  
+[ezlib.recipe.get.list(_value_)](https://github.com/Aidan647/ezlib/wiki/Recipe#list)  
 [ezlib.recipe.find.ingredient(ingredient)](https://github.com/Aidan647/ezlib/wiki/Recipe#ingredient-1)  
 [ezlib.recipe.find.result(ingredient)](https://github.com/Aidan647/ezlib/wiki/Recipe#result-1)  
-[ezlib.recipe.get.list(_value_)](https://github.com/Aidan647/ezlib/wiki/Recipe#list)  
 
 ***
 # [Item](https://github.com/Aidan647/ezlib/wiki/Item)  
@@ -34,6 +34,7 @@
 ***
 
 # [Other](https://github.com/Aidan647/ezlib/wiki/Other)
-[ezlib.log_tbl(table)](https://github.com/Aidan647/ezlib/wiki/Other#table-to-log)  
+[ezlib.log.print(table)](https://github.com/Aidan647/ezlib/wiki/Other#table-to-log)  
 [ezlib.tbl.remove(list1, list2)](https://github.com/Aidan647/ezlib/wiki/Other#remove)  
 [ezlib.tbl.add(_value_1, value_2, value_3, value_4, value_5_)](https://github.com/Aidan647/ezlib/wiki/Other#add)  
+[ezlib.string.add(_string_1_, _string_2_, _string_3_, _string_4_, _string_5_)](https://github.com/Aidan647/ezlib/wiki/Other#ezlibstringaddstring_1-string_2-string_3-string_4-string_5)
