@@ -1,5 +1,5 @@
 * ##  Table to log
-  * #### ezlib.log_tbl(table)
+  * #### ezlib.log.print(table)
     * Returns table to log
 * # Table
   * ### Remove
