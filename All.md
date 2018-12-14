@@ -12,12 +12,16 @@
 [ezlib.recipe.get.result(recipe_name)](https://github.com/Aidan647/ezlib/wiki/Recipe#result-4)  
 
 ***
-# [Item](https://github.com/Aidan647/ezlib/wiki/Item)  
-[ezlib.item.get.list(_value_)](https://github.com/Aidan647/ezlib/wiki/Item#list)  
+# [Item](https://github.com/Aidan647/ezlib/wiki/Item)   
+[ezlib.item.add.flag(recipe_name, flag)](https://github.com/Aidan647/ezlib/wiki/Item#flag)  
+[ezlib.item.remove.flag(recipe_name, flag)](https://github.com/Aidan647/ezlib/wiki/Item#flag-1)  
+[ezlib.item.get.list(_value_)](https://github.com/Aidan647/ezlib/wiki/Item#list) 
 
 ***
 # [Entity](https://github.com/Aidan647/ezlib/wiki/Entity)  
-[ezlib.Entity.get.list(type,_value_)](https://github.com/Aidan647/ezlib/wiki/Entity#list)  
+[ezlib.entity.add.flag(entity_name, type, flag)](https://github.com/Aidan647/ezlib/wiki/Entity#flag)  
+[ezlib.entity.remove.flag(entity_name, type, flag)](https://github.com/Aidan647/ezlib/wiki/Entity#flag-1)  
+[ezlib.entity.get.list(type,_value_)](https://github.com/Aidan647/ezlib/wiki/Entity#list)  
 
 ***
 # [Tech](https://github.com/Aidan647/ezlib/wiki/Tech)
