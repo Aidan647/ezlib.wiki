@@ -1,3 +1,13 @@
+* # Add
+  * ###  Flag
+    * #### ezlib.entity.add.flag(entity_name, type, flag)
+    * Adds flag to entity
+
+* # Remove
+  * ###  Flag
+    * #### ezlib.entity.remove.flag(entity_name, type, flag)
+    * Removes flag from entity
+
 * # Get
   * ## list
     * ### ezlib.entity.get.list(type,_value_)
