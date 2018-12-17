@@ -22,4 +22,14 @@ Use like this examples:
   
 **or**
 > `ezlib.item.get.list({not_items = 1, fuel_category = "chemical"})`  
+  
+Output format is  
+> {  
+> {name, type},  
+> {name, type},  
+> {name, type}  
+> }  
+  
+**or**
+> {name, type}
 
