@@ -16,7 +16,7 @@ Lets see in item example:
 > Will return all items in subgroup **smelting-machine**
 
 ## ezlib.item.get.list(value) 
-not_items = 1 this setting output all items that not type item _(Ex. Gun, ammo, tool ...)_  
+`not_items = 1` this setting output all items that not type item _(Ex. Gun, ammo, tool ...)_  
 Use like this examples:
 > `ezlib.item.get.list({not_items = 1})`  
   
